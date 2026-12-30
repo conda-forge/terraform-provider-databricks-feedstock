@@ -1,6 +1,6 @@
 {% set provider = "databricks" %}
 {% set goname = "github.com/databricks/terraform-provider-"+provider.lower() %}
-{% set version = "1.148.0" %}
+{% set version = "1.150.0" %}
 
 {% set name = goname.split('/')[-1] %}
 
@@ -13,7 +13,7 @@ package:
 
 source:
   url: https://{{ goname }}/archive/v{{ version }}.tar.gz
-  sha256: a6bfbcba71b8e93624df247b3ed685d296fd3f0c5f42a613c57f8777bf32e3af
+  sha256: c1a90621af88617cdb3e0cce60818d7d82dc8c71ea7a3f95117a43877732d246
 
 build:
   number: 0
